@@ -1,0 +1,190 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f5f7fa;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    background: white;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.title {
+    text-align: center;
+    font-size: 2rem;
+    color: #1976d2;
+    margin-bottom: 1rem;
+}
+
+.upload-form {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.file-input {
+    display: block;
+    margin: 0 auto 1rem;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 60%;
+    font-size: 1rem;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-decoration: none;
+}
+
+.btn.primary {
+    background-color: #1976d2;
+    color: white;
+}
+
+.btn.primary:hover {
+    background-color: #1565c0;
+}
+
+.btn.secondary {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn.secondary:hover {
+    background-color: #cfcfcf;
+}
+
+.info {
+    background: #e3f2fd;
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.info h3 {
+    color: #1976d2;
+    margin-top: 2rem;
+}
+
+.chart {
+    height: 400px;
+    margin: 1rem 0;
+}
+
+.stats {
+    margin-bottom: 1rem;
+}
+
+.stat-box {
+    flex: 1;
+    background: #e3f2fd;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-box.red {
+    background: #ffcdd2;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+}
+
+table thead {
+    background: #f0f0f0;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tr.attack {
+    background-color: #ffebee;
+}
+
+tr.normal {
+    background-color: #e8f5e9;
+}
+
+.description {
+    font-size: 1.1rem;
+    color: #444;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    line-height: 1.6;
+}
+
+footer {
+    margin-top: 3rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    background: #f0f0f0;
+    padding: 1rem;
+    border-top: 1px solid #ccc;
+}
+
+.info ul {
+    list-style-type: disc;
+    margin-left: 2rem;
+    margin-top: 0.5rem;
+}
+
+.info ul li {
+    margin-bottom: 0.5rem;
+}
+
+.info p, .info ul {
+    font-size: 1rem;
+    color: #555;
+}
+
+.info.compact {
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.center {
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.fancy-button {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(45deg, #1976d2, #42a5f5);
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.fancy-button:hover {
+    background: linear-gradient(45deg, #1565c0, #2196f3);
+    transform: scale(1.05);
+}

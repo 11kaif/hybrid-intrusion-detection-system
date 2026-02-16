@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Network Intrusion Detection</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">🔒 An advanced cybersecurity framework using CNN and autoencoders for network intrusion detection system and prevention</h1>
+
+        <p class="description">
+            Welcome to the Hybrid Network Intrusion Detection System (HNIDS). This intelligent dashboard helps detect malicious activities in real-time network traffic using a combination of Convolutional Neural Networks (CNN) and Autoencoders.
+        </p>
+
+        <form class="upload-form" method="POST" action="/analyze" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".csv" class="file-input">
+            <div class="button-group">
+                <button type="submit" class="btn primary">📤 Analyze Uploaded File</button>
+                <button type="submit" name="sample" value="true" class="btn secondary">🧪 Use Sample Data</button>
+            </div>
+        </form>
+
+        <div class="info">
+            <h3>🛠️ How It Works:</h3>
+            <ol>
+                <li><strong>Step 1:</strong> Upload a CSV file with 41 network features (as per NSL-KDD or similar datasets).</li>
+                <li><strong>Step 2:</strong> The system applies preprocessing and runs a CNN-Autoencoder hybrid model.</li>
+                <li><strong>Step 3:</strong> Intrusions are detected based on learned anomalies and patterns.</li>
+                <li><strong>Step 4:</strong> Results are visualized and categorized as <em>Normal</em> or <em>Attack</em>.</li>
+            </ol>
+        </div>
+
+        <div class="info">
+            <h3>📌 Important Notes:</h3>
+            <ul>
+                <li>Ensure your dataset is properly formatted (.csv) and contains the expected feature columns.</li>
+                <li>Confidence scores indicate the system’s certainty about the prediction.</li>
+                <li>This tool is meant for educational and research purposes only.</li>
+            </ul>
+        </div>
+
+        <div class="info">
+            <h3>📚 About the Model:</h3>
+            <p>
+                This hybrid IDS integrates two powerful architectures: 
+                <strong>Autoencoders</strong> (for anomaly detection and dimensionality reduction) and 
+                <strong>CNNs</strong> (for pattern recognition). The fusion allows the system to learn both normal behaviors and malicious variations in traffic.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p>🔐 Developed as part of a cybersecurity initiative. For support or source code, contact the project teammates.</p>
+    </footer>
+</body>
+</html>
